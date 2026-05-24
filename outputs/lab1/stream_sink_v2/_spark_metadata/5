@@ -1,0 +1,7 @@
+v1
+{"path":"file:///home/ranajabry/de2/assignment1/outputs/lab1/stream_sink_v2/part-00000-2343a999-75d6-4346-93f1-581869e5eda2-c000.snappy.parquet","size":895,"isDir":false,"modificationTime":1778435460321,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/ranajabry/de2/assignment1/outputs/lab1/stream_sink_v2/part-00096-571e2fe0-03c5-4c9e-9190-37ec3c86f3a5-c000.snappy.parquet","size":2072,"isDir":false,"modificationTime":1778435460919,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/ranajabry/de2/assignment1/outputs/lab1/stream_sink_v2/part-00124-8a4106ac-50e8-489b-9d6d-61553fde3133-c000.snappy.parquet","size":2072,"isDir":false,"modificationTime":1778435461108,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/ranajabry/de2/assignment1/outputs/lab1/stream_sink_v2/part-00129-4c8e0a44-5f7f-430b-8070-3acd141d2130-c000.snappy.parquet","size":2096,"isDir":false,"modificationTime":1778435461197,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/ranajabry/de2/assignment1/outputs/lab1/stream_sink_v2/part-00145-5e82eda8-4f9d-435b-8032-c4ef7828ceb6-c000.snappy.parquet","size":2064,"isDir":false,"modificationTime":1778435461257,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/ranajabry/de2/assignment1/outputs/lab1/stream_sink_v2/part-00168-e5d8a4b6-de23-4a27-b6b8-3a0204f1e446-c000.snappy.parquet","size":2064,"isDir":false,"modificationTime":1778435461431,"blockReplication":1,"blockSize":33554432,"action":"add"}

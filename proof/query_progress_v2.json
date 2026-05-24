@@ -1,0 +1,64 @@
+{
+  "id": "56eb13e7-ed4d-46fd-a36d-bf8cc636b889",
+  "runId": "40949eed-51f5-4e59-8dbd-052c189717ab",
+  "name": null,
+  "timestamp": "2026-05-10T17:51:30.010Z",
+  "batchId": 6,
+  "batchDuration": 1464,
+  "durationMs": {
+    "triggerExecution": 1463,
+    "queryPlanning": 11,
+    "getBatch": 6,
+    "commitOffsets": 18,
+    "latestOffset": 31,
+    "addBatch": 1375,
+    "walCommit": 18
+  },
+  "eventTime": {
+    "min": "2026-05-09T11:03:11.000Z",
+    "avg": "2026-05-09T11:15:08.090Z",
+    "watermark": "2026-05-09T10:52:33.000Z",
+    "max": "2026-05-09T11:27:34.000Z"
+  },
+  "stateOperators": [
+    {
+      "operatorName": "stateStoreSave",
+      "numRowsTotal": 13,
+      "numRowsUpdated": 6,
+      "numRowsRemoved": 0,
+      "allUpdatesTimeMs": 336,
+      "allRemovalsTimeMs": 346,
+      "commitTimeMs": 13967,
+      "memoryUsedBytes": 93080,
+      "numRowsDroppedByWatermark": 0,
+      "numShufflePartitions": 200,
+      "numStateStoreInstances": 200,
+      "customMetrics": {
+        "stateOnCurrentVersionSizeBytes": 27232,
+        "loadedMapCacheHitCount": 2400,
+        "loadedMapCacheMissCount": 0
+      }
+    }
+  ],
+  "sources": [
+    {
+      "description": "FileStreamSource[file:/home/ranajabry/de2/assignment1/data/landing]",
+      "startOffset": "{\"logOffset\":5}",
+      "endOffset": "{\"logOffset\":6}",
+      "latestOffset": "None",
+      "numInputRows": 11,
+      "inputRowsPerSecond": 0.3667522421898443,
+      "processedRowsPerSecond": 7.5136612021857925,
+      "metrics": {}
+    }
+  ],
+  "sink": {
+    "description": "FileSink[file:/home/ranajabry/de2/assignment1/outputs/lab1/stream_sink_v2]",
+    "numOutputRows": -1,
+    "metrics": {}
+  },
+  "numInputRows": 11,
+  "inputRowsPerSecond": 0.3667522421898443,
+  "processedRowsPerSecond": 7.5136612021857925,
+  "observedMetrics": {}
+}
